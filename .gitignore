@@ -1,0 +1,10 @@
+# Compiled executable
+baseline
+
+# C/C++ generated files
+*.o
+*.i
+*.s
+
+# macOS generated metadata
+.DS_Store
